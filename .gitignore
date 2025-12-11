@@ -1,0 +1,53 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE settings
+.vscode/
+.idea/
+*.swp
+
+# Temporary files
+*.log
+*.tmp
+
+# Python cache (for helper scripts)
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Build artifacts
+*.o
+*.out
+*.so
+*.a
+*.d
+
+# AFL++ fuzzing output
+fuzz/output/
+fuzz/findings/
+fuzz/crashes/
+fuzz/hangs/
+fuzz/queue/
+fuzz/.afl-*
+*.cur_input
+
+# Docker build context
+docker-build/
+*.tar
+
+# Ignore binaries produced inside the container
+*.bin
+*.elf
+*.asm
+*.s
+
+# Reports generated locally
+*.pdf
+*.aux
+*.toc
+*.out
+*.synctex.gz
+*.fls
+*.fdb_latexmk
