@@ -42,12 +42,3 @@ docker-build/
 *.elf
 *.asm
 *.s
-
-# Reports generated locally
-*.pdf
-*.aux
-*.toc
-*.out
-*.synctex.gz
-*.fls
-*.fdb_latexmk
